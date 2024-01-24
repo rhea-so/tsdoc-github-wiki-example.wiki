@@ -5,5 +5,5 @@
 
 ### Modules
 
-- [sub](../wiki/sub)
-- [sum](../wiki/sum)
+- [arithmetic](../wiki/arithmetic)
+- [calculator](../wiki/calculator)
