@@ -1,29 +1,31 @@
 # Class: Calculator
 
-[calculator](../wiki/calculator).Calculator
+[Calculator](../wiki/Calculator).Calculator
+
+Calculator class for basic arithmetic operations.
 
 ## Table of contents
 
 ### Constructors
 
-- [constructor](../wiki/calculator.Calculator#constructor)
+- [constructor](../wiki/Calculator.Calculator#constructor)
 
 ### Properties
 
-- [value](../wiki/calculator.Calculator#value)
+- [value](../wiki/Calculator.Calculator#value)
 
 ### Methods
 
-- [add](../wiki/calculator.Calculator#add)
-- [div](../wiki/calculator.Calculator#div)
-- [mul](../wiki/calculator.Calculator#mul)
-- [sub](../wiki/calculator.Calculator#sub)
+- [add](../wiki/Calculator.Calculator#add)
+- [div](../wiki/Calculator.Calculator#div)
+- [mul](../wiki/Calculator.Calculator#mul)
+- [sub](../wiki/Calculator.Calculator#sub)
 
 ## Constructors
 
 ### constructor
 
-• **new Calculator**(`value?`): [`Calculator`](../wiki/calculator.Calculator)
+• **new Calculator**(`value?`): [`Calculator`](../wiki/Calculator.Calculator)
 
 Creates a new calculator.
 
@@ -35,7 +37,7 @@ Creates a new calculator.
 
 #### Returns
 
-[`Calculator`](../wiki/calculator.Calculator)
+[`Calculator`](../wiki/Calculator.Calculator)
 
 **`Example`**
 
@@ -53,7 +55,7 @@ console.log(calc.value); // 1
 
 #### Defined in
 
-[calculator/calculator.ts:37](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4d41838/src/calculator/calculator.ts#L37)
+[calculator/calculator.ts:35](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4b60308/src/calculator/calculator.ts#L35)
 
 ## Properties
 
@@ -78,7 +80,7 @@ console.log(calc.value); // 0
 
 #### Defined in
 
-[calculator/calculator.ts:20](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4d41838/src/calculator/calculator.ts#L20)
+[calculator/calculator.ts:18](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4b60308/src/calculator/calculator.ts#L18)
 
 ## Methods
 
@@ -112,7 +114,7 @@ console.log(calc.value); // 1
 
 #### Defined in
 
-[calculator/calculator.ts:53](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4d41838/src/calculator/calculator.ts#L53)
+[calculator/calculator.ts:51](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4b60308/src/calculator/calculator.ts#L51)
 
 ___
 
@@ -154,7 +156,7 @@ console.log(calc.value); // 0.5
 
 #### Defined in
 
-[calculator/calculator.ts:113](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4d41838/src/calculator/calculator.ts#L113)
+[calculator/calculator.ts:111](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4b60308/src/calculator/calculator.ts#L111)
 
 ___
 
@@ -196,7 +198,7 @@ console.log(calc.value); // 2
 
 #### Defined in
 
-[calculator/calculator.ts:91](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4d41838/src/calculator/calculator.ts#L91)
+[calculator/calculator.ts:89](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4b60308/src/calculator/calculator.ts#L89)
 
 ___
 
@@ -230,4 +232,4 @@ console.log(calc.value); // -1
 
 #### Defined in
 
-[calculator/calculator.ts:69](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4d41838/src/calculator/calculator.ts#L69)
+[calculator/calculator.ts:67](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4b60308/src/calculator/calculator.ts#L67)

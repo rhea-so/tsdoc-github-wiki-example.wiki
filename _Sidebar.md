@@ -3,7 +3,7 @@
 - [Home](../wiki/Home)
 - [Exports](../wiki/Exports)
 
-### Modules
+### Namespaces
 
-- [arithmetic](../wiki/arithmetic)
-- [calculator](../wiki/calculator)
+- [Arithmetic](../wiki/Arithmetic)
+- [Calculator](../wiki/Calculator)

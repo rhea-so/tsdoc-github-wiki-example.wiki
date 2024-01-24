@@ -2,7 +2,7 @@
 
 ## Table of contents
 
-### Modules
+### Namespaces
 
-- [arithmetic](../wiki/arithmetic)
-- [calculator](../wiki/calculator)
+- [Arithmetic](../wiki/Arithmetic)
+- [Calculator](../wiki/Calculator)

@@ -1,13 +1,15 @@
-# Module: arithmetic
+# Namespace: Arithmetic
+
+Arithmetic module for basic arithmetic operations.
 
 ## Table of contents
 
 ### Functions
 
-- [add](../wiki/arithmetic#add)
-- [div](../wiki/arithmetic#div)
-- [mul](../wiki/arithmetic#mul)
-- [sub](../wiki/arithmetic#sub)
+- [add](../wiki/Arithmetic#add)
+- [div](../wiki/Arithmetic#div)
+- [mul](../wiki/Arithmetic#mul)
+- [sub](../wiki/Arithmetic#sub)
 
 ## Functions
 
@@ -46,7 +48,7 @@ add(3, 1);
 
 #### Defined in
 
-[arithmetic.ts:17](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4d41838/src/arithmetic.ts#L17)
+[arithmetic.ts:22](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4b60308/src/arithmetic.ts#L22)
 
 ___
 
@@ -92,7 +94,7 @@ div(1, -3);
 
 #### Defined in
 
-[arithmetic.ts:92](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4d41838/src/arithmetic.ts#L92)
+[arithmetic.ts:97](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4b60308/src/arithmetic.ts#L97)
 
 ___
 
@@ -138,7 +140,7 @@ mul(1, -3);
 
 #### Defined in
 
-[arithmetic.ts:67](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4d41838/src/arithmetic.ts#L67)
+[arithmetic.ts:72](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4b60308/src/arithmetic.ts#L72)
 
 ___
 
@@ -184,4 +186,4 @@ sub(1, 3);
 
 #### Defined in
 
-[arithmetic.ts:42](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4d41838/src/arithmetic.ts#L42)
+[arithmetic.ts:47](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4b60308/src/arithmetic.ts#L47)
