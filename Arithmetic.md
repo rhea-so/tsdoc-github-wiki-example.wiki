@@ -48,7 +48,7 @@ add(3, 1);
 
 #### Defined in
 
-[arithmetic.ts:22](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4b60308/src/arithmetic.ts#L22)
+[arithmetic.ts:22](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/353899b/src/arithmetic.ts#L22)
 
 ___
 
@@ -94,7 +94,7 @@ div(1, -3);
 
 #### Defined in
 
-[arithmetic.ts:97](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4b60308/src/arithmetic.ts#L97)
+[arithmetic.ts:97](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/353899b/src/arithmetic.ts#L97)
 
 ___
 
@@ -140,7 +140,7 @@ mul(1, -3);
 
 #### Defined in
 
-[arithmetic.ts:72](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4b60308/src/arithmetic.ts#L72)
+[arithmetic.ts:72](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/353899b/src/arithmetic.ts#L72)
 
 ___
 
@@ -186,4 +186,4 @@ sub(1, 3);
 
 #### Defined in
 
-[arithmetic.ts:47](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/4b60308/src/arithmetic.ts#L47)
+[arithmetic.ts:47](https://github.com/rhea-so/tsdoc-github-wiki-example/blob/353899b/src/arithmetic.ts#L47)
